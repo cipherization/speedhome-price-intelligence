@@ -1,5 +1,5 @@
 # Data files (too large, not needed for deployment)
-*.json
+# *.json  
 __pycache__/
 *.pyc
 .streamlit/secrets.toml
